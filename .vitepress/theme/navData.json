@@ -330,6 +330,11 @@
         "icon": "fa-brands fa-n"
       },
       {
+        "name": "railway",
+        "link": "https://railway.com/",
+        "icon": "fa-solid fa-train"
+      },
+      {
         "name": "cloudzyro",
         "link": "https://cloudzyro.com/",
         "icon": "fa-solid fa-cloud"
