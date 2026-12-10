@@ -851,9 +851,9 @@
         "icon": "fa-solid fa-code"
       },
       {
-        "name": "ipv64",
-        "link": "https://ipv64.net/",
-        "icon": "fa-solid fa-server"
+        "name": "freedns 免费域名",
+        "link": "https://freedns.my/",
+        "icon": "fa-solid fa-network-wired"
       },
       {
         "name": "Zerexa Domains 免费域名",
