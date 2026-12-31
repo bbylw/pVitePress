@@ -219,9 +219,9 @@
         "icon": "fa-solid fa-code"
       },
       {
-        "name": "streamlake.ai",
-        "link": "https://www.streamlake.ai/",
-        "icon": "fa-solid fa-code"
+        "name": "freecode",
+        "link": "https://freecode.sh/",
+        "icon": "fa-solid fa-terminal"
       },
       {
         "name": "freebuff",
