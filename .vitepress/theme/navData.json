@@ -139,9 +139,9 @@
         "icon": "fa-solid fa-mask"
       },
       {
-        "name": "chutes.ai",
-        "link": "https://chutes.ai/",
-        "icon": "fa-solid fa-chalkboard"
+        "name": "perplexity",
+        "link": "https://www.perplexity.ai/",
+        "icon": "fa-solid fa-asterisk"
       },
       {
         "name": "huggingface",
